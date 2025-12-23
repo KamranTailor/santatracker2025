@@ -1,0 +1,2942 @@
+[
+  {
+    "id": "takeoff",
+    "location": {
+      "lat": 84.6,
+      "lng": 168
+    }
+  },
+  {
+    "id": "provideniya",
+    "location": {
+      "lat": 64.436249,
+      "lng": -173.233337
+    }
+  },
+  {
+    "id": "anadyr",
+    "location": {
+      "lat": 64.736656,
+      "lng": 177.477371
+    }
+  },
+  {
+    "id": "petropavlovsk-kamchatsky",
+    "location": {
+      "lat": 53.061562,
+      "lng": 158.622482
+    }
+  },
+  {
+    "id": "bikini",
+    "location": {
+      "lat": 11.626074,
+      "lng": 165.545318
+    }
+  },
+  {
+    "id": "majuro",
+    "location": {
+      "lat": 7.110464,
+      "lng": 171.13456
+    }
+  },
+  {
+    "id": "tarawa",
+    "location": {
+      "lat": 1.4518171,
+      "lng": 172.9716617
+    }
+  },
+  {
+    "id": "funafuti",
+    "location": {
+      "lat": -8.5211471,
+      "lng": 179.1961926
+    }
+  },
+  {
+    "id": "atafu",
+    "location": {
+      "lat": -8.55543,
+      "lng": -172.47252
+    }
+  },
+  {
+    "id": "apia",
+    "location": {
+      "lat": -13.834225,
+      "lng": -171.767476
+    }
+  },
+  {
+    "id": "suva",
+    "location": {
+      "lat": -18.08769,
+      "lng": 178.3841
+    }
+  },
+  {
+    "id": "nukualofa",
+    "location": {
+      "lat": -21.1393418,
+      "lng": -175.204947
+    }
+  },
+  {
+    "id": "auckland",
+    "location": {
+      "lat": -36.847385,
+      "lng": 174.765735
+    }
+  },
+  {
+    "id": "napier",
+    "location": {
+      "lat": -39.502581,
+      "lng": 176.89863
+    }
+  },
+  {
+    "id": "wellington",
+    "location": {
+      "lat": -41.28648,
+      "lng": 174.776217
+    }
+  },
+  {
+    "id": "christchurch",
+    "location": {
+      "lat": -43.531637,
+      "lng": 172.636645
+    }
+  },
+  {
+    "id": "mcmurdo_station",
+    "location": {
+      "lat": -77.8418779,
+      "lng": 166.6863447
+    }
+  },
+  {
+    "id": "queenstown",
+    "location": {
+      "lat": -45.03052,
+      "lng": 168.669199
+    }
+  },
+  {
+    "id": "noumea",
+    "location": {
+      "lat": -22.270994,
+      "lng": 166.443273
+    }
+  },
+  {
+    "id": "luganville",
+    "location": {
+      "lat": -15.51268,
+      "lng": 167.151993
+    }
+  },
+  {
+    "id": "honiara",
+    "location": {
+      "lat": -9.426761,
+      "lng": 159.948735
+    }
+  },
+  {
+    "id": "gizo",
+    "location": {
+      "lat": -8.1,
+      "lng": 156.85
+    }
+  },
+  {
+    "id": "yaren",
+    "location": {
+      "lat": -0.5466857,
+      "lng": 166.9210913
+    }
+  },
+  {
+    "id": "kolonia",
+    "location": {
+      "lat": 6.9608,
+      "lng": 158.208795
+    }
+  },
+  {
+    "id": "urup",
+    "location": {
+      "lat": 45.89974,
+      "lng": 149.982132
+    }
+  },
+  {
+    "id": "onekotan",
+    "location": {
+      "lat": 49.445231,
+      "lng": 154.765861
+    }
+  },
+  {
+    "id": "magadan",
+    "location": {
+      "lat": 59.55632,
+      "lng": 150.81308
+    }
+  },
+  {
+    "id": "yuzhno-sakhalinsk",
+    "location": {
+      "lat": 50.157665,
+      "lng": 143.18821
+    }
+  },
+  {
+    "id": "birobidzhan",
+    "location": {
+      "lat": 48.783333,
+      "lng": 132.933333
+    }
+  },
+  {
+    "id": "vladivostok",
+    "location": {
+      "lat": 43.13137,
+      "lng": 131.923828
+    }
+  },
+  {
+    "id": "chichi-jima_island",
+    "location": {
+      "lat": 27.094,
+      "lng": 142.192
+    }
+  },
+  {
+    "id": "iwo_jima",
+    "location": {
+      "lat": 24.783305,
+      "lng": 141.319448
+    }
+  },
+  {
+    "id": "saipan",
+    "location": {
+      "lat": 15.208083,
+      "lng": 145.75101
+    }
+  },
+  {
+    "id": "hagatna",
+    "location": {
+      "lat": 13.46671,
+      "lng": 144.746506
+    }
+  },
+  {
+    "id": "yap_islands",
+    "location": {
+      "lat": 9.537352,
+      "lng": 138.124779
+    }
+  },
+  {
+    "id": "kavieng",
+    "location": {
+      "lat": -2.570388,
+      "lng": 150.808103
+    }
+  },
+  {
+    "id": "lae",
+    "location": {
+      "lat": -6.72367,
+      "lng": 146.990906
+    }
+  },
+  {
+    "id": "port_moresby",
+    "location": {
+      "lat": -9.481553,
+      "lng": 147.190242
+    }
+  },
+  {
+    "id": "cairns",
+    "location": {
+      "lat": -16.923151,
+      "lng": 145.773897
+    }
+  },
+  {
+    "id": "townsville",
+    "location": {
+      "lat": -19.258106,
+      "lng": 146.818351
+    }
+  },
+  {
+    "id": "mackay",
+    "location": {
+      "lat": -21.14342,
+      "lng": 149.186845
+    }
+  },
+  {
+    "id": "brisbane",
+    "location": {
+      "lat": -27.46758,
+      "lng": 153.027892
+    }
+  },
+  {
+    "id": "sydney",
+    "location": {
+      "lat": -33.867139,
+      "lng": 151.207114
+    }
+  },
+  {
+    "id": "wollongong",
+    "location": {
+      "lat": -34.424984,
+      "lng": 150.8931239
+    }
+  },
+  {
+    "id": "canberra",
+    "location": {
+      "lat": -35.28204,
+      "lng": 149.12858
+    }
+  },
+  {
+    "id": "melbourne",
+    "location": {
+      "lat": -37.814251,
+      "lng": 144.963169
+    }
+  },
+  {
+    "id": "hobart",
+    "location": {
+      "lat": -42.882743,
+      "lng": 147.330234
+    }
+  },
+  {
+    "id": "adelaide",
+    "location": {
+      "lat": -34.92577,
+      "lng": 138.599732
+    }
+  },
+  {
+    "id": "alice_springs",
+    "location": {
+      "lat": -23.700358,
+      "lng": 133.880889
+    }
+  },
+  {
+    "id": "darwin",
+    "location": {
+      "lat": -12.461334,
+      "lng": 130.841904
+    }
+  },
+  {
+    "id": "dili",
+    "location": {
+      "lat": -8.5568557,
+      "lng": 125.5603143
+    }
+  },
+  {
+    "id": "ambon",
+    "location": {
+      "lat": -3.692929,
+      "lng": 128.181697
+    }
+  },
+  {
+    "id": "koror",
+    "location": {
+      "lat": 7.343782,
+      "lng": 134.484604
+    }
+  },
+  {
+    "id": "naha",
+    "location": {
+      "lat": 26.228759,
+      "lng": 127.688942
+    }
+  },
+  {
+    "id": "fukuoka",
+    "location": {
+      "lat": 33.657471,
+      "lng": 130.432725
+    }
+  },
+  {
+    "id": "busan",
+    "location": {
+      "lat": 35.158148,
+      "lng": 129.037455
+    }
+  },
+  {
+    "id": "kyoto",
+    "location": {
+      "lat": 35.011636,
+      "lng": 135.768029
+    }
+  },
+  {
+    "id": "fuji",
+    "location": {
+      "lat": 35.36497,
+      "lng": 138.731275
+    }
+  },
+  {
+    "id": "yokohama",
+    "location": {
+      "lat": 35.443708,
+      "lng": 139.638026
+    }
+  },
+  {
+    "id": "tokyo",
+    "location": {
+      "lat": 35.678451,
+      "lng": 139.682282
+    }
+  },
+  {
+    "id": "niigata",
+    "location": {
+      "lat": 37.912579,
+      "lng": 139.060832
+    }
+  },
+  {
+    "id": "hakodate",
+    "location": {
+      "lat": 41.768274,
+      "lng": 140.72972
+    }
+  },
+  {
+    "id": "seoul",
+    "location": {
+      "lat": 37.566535,
+      "lng": 126.977969
+    }
+  },
+  {
+    "id": "pyongyang",
+    "location": {
+      "lat": 39.014916,
+      "lng": 125.71106
+    }
+  },
+  {
+    "id": "yakutsk",
+    "location": {
+      "lat": 62.039261,
+      "lng": 129.746399
+    }
+  },
+  {
+    "id": "irkutsk",
+    "location": {
+      "lat": 52.275261,
+      "lng": 104.30864
+    }
+  },
+  {
+    "id": "ulaanbaatar",
+    "location": {
+      "lat": 47.919535,
+      "lng": 106.917655
+    }
+  },
+  {
+    "id": "hohhot",
+    "location": {
+      "lat": 40.847236,
+      "lng": 111.744899
+    }
+  },
+  {
+    "id": "beijing",
+    "location": {
+      "lat": 39.904214,
+      "lng": 116.407413
+    }
+  },
+  {
+    "id": "xian",
+    "location": {
+      "lat": 34.25144,
+      "lng": 108.946749
+    }
+  },
+  {
+    "id": "chongqing",
+    "location": {
+      "lat": 29.552778,
+      "lng": 106.545833
+    }
+  },
+  {
+    "id": "shanghai",
+    "location": {
+      "lat": 31.222222,
+      "lng": 121.475
+    }
+  },
+  {
+    "id": "changsha",
+    "location": {
+      "lat": 28.228296,
+      "lng": 112.937529
+    }
+  },
+  {
+    "id": "kowloon",
+    "location": {
+      "lat": 22.321423,
+      "lng": 114.169003
+    }
+  },
+  {
+    "id": "taipei",
+    "location": {
+      "lat": 25.091818,
+      "lng": 121.559601
+    }
+  },
+  {
+    "id": "baguio",
+    "location": {
+      "lat": 16.403072,
+      "lng": 120.597017
+    }
+  },
+  {
+    "id": "manila",
+    "location": {
+      "lat": 14.583333,
+      "lng": 120.966667
+    }
+  },
+  {
+    "id": "cebu",
+    "location": {
+      "lat": 10.30978,
+      "lng": 123.892273
+    }
+  },
+  {
+    "id": "muara",
+    "location": {
+      "lat": 4.805784,
+      "lng": 114.646698
+    }
+  },
+  {
+    "id": "bintulu",
+    "location": {
+      "lat": 3.193499,
+      "lng": 113.467076
+    }
+  },
+  {
+    "id": "denpasar",
+    "location": {
+      "lat": -8.669407,
+      "lng": 115.215809
+    }
+  },
+  {
+    "id": "broome",
+    "location": {
+      "lat": -17.955123,
+      "lng": 122.241457
+    }
+  },
+  {
+    "id": "albany",
+    "location": {
+      "lat": -35.023873,
+      "lng": 117.883543
+    }
+  },
+  {
+    "id": "perth",
+    "location": {
+      "lat": -31.9554,
+      "lng": 115.85859
+    }
+  },
+  {
+    "id": "the_settlement",
+    "location": {
+      "lat": -10.428593,
+      "lng": 105.680687
+    }
+  },
+  {
+    "id": "jakarta",
+    "location": {
+      "lat": -6.211544,
+      "lng": 106.845172
+    }
+  },
+  {
+    "id": "pelambang",
+    "location": {
+      "lat": -2.988213,
+      "lng": 104.76537
+    }
+  },
+  {
+    "id": "singapore",
+    "location": {
+      "lat": 1.370414,
+      "lng": 103.822861
+    }
+  },
+  {
+    "id": "kuala_lumpur",
+    "location": {
+      "lat": 3.140215,
+      "lng": 101.69317
+    }
+  },
+  {
+    "id": "port_blair",
+    "location": {
+      "lat": 11.618338,
+      "lng": 92.722088
+    }
+  },
+  {
+    "id": "bangkok",
+    "location": {
+      "lat": 13.723419,
+      "lng": 100.476232
+    }
+  },
+  {
+    "id": "siem_reap",
+    "location": {
+      "lat": 13.437159,
+      "lng": 103.858892
+    }
+  },
+  {
+    "id": "ho_chi_minh_city",
+    "location": {
+      "lat": 10.777152,
+      "lng": 106.700174
+    }
+  },
+  {
+    "id": "vientiane",
+    "location": {
+      "lat": 17.962769,
+      "lng": 102.614429
+    }
+  },
+  {
+    "id": "hanoi",
+    "location": {
+      "lat": 21.033333,
+      "lng": 105.85
+    }
+  },
+  {
+    "id": "kunming",
+    "location": {
+      "lat": 24.878769,
+      "lng": 102.829941
+    }
+  },
+  {
+    "id": "lhasa",
+    "location": {
+      "lat": 29.647222,
+      "lng": 91.145833
+    }
+  },
+  {
+    "id": "urumqi",
+    "location": {
+      "lat": 43.825645,
+      "lng": 87.616823
+    }
+  },
+  {
+    "id": "krasnoyarsk",
+    "location": {
+      "lat": 56.001251,
+      "lng": 92.88559
+    }
+  },
+  {
+    "id": "norilsk",
+    "location": {
+      "lat": 69.330406,
+      "lng": 88.220482
+    }
+  },
+  {
+    "id": "dudinka",
+    "location": {
+      "lat": 69.408341,
+      "lng": 86.181664
+    }
+  },
+  {
+    "id": "omsk",
+    "location": {
+      "lat": 54.970902,
+      "lng": 73.393753
+    }
+  },
+  {
+    "id": "astana",
+    "location": {
+      "lat": 51.168841,
+      "lng": 71.467147
+    }
+  },
+  {
+    "id": "bishkek",
+    "location": {
+      "lat": 42.880747,
+      "lng": 74.576073
+    }
+  },
+  {
+    "id": "dushanbe",
+    "location": {
+      "lat": 38.554718,
+      "lng": 68.777447
+    }
+  },
+  {
+    "id": "thimphu",
+    "location": {
+      "lat": 27.4727924,
+      "lng": 89.6392863
+    }
+  },
+  {
+    "id": "mount_everest",
+    "location": {
+      "lat": 27.983333,
+      "lng": 86.933333
+    }
+  },
+  {
+    "id": "pokhara",
+    "location": {
+      "lat": 28.2025654,
+      "lng": 83.985008
+    }
+  },
+  {
+    "id": "kolkata",
+    "location": {
+      "lat": 22.572646,
+      "lng": 88.363895
+    }
+  },
+  {
+    "id": "dhaka",
+    "location": {
+      "lat": 23.709921,
+      "lng": 90.407143
+    }
+  },
+  {
+    "id": "chiang_mai",
+    "location": {
+      "lat": 18.780217,
+      "lng": 98.96759
+    }
+  },
+  {
+    "id": "yangon",
+    "location": {
+      "lat": 16.849022,
+      "lng": 96.187598
+    }
+  },
+  {
+    "id": "diego_garcia",
+    "location": {
+      "lat": -7.336367,
+      "lng": 72.422489
+    }
+  },
+  {
+    "id": "maldives",
+    "location": {
+      "lat": 3.202778,
+      "lng": 73.22068
+    }
+  },
+  {
+    "id": "galle",
+    "location": {
+      "lat": 6.029592,
+      "lng": 80.217144
+    }
+  },
+  {
+    "id": "panaji",
+    "location": {
+      "lat": 15.491921,
+      "lng": 73.820409
+    }
+  },
+  {
+    "id": "mumbai",
+    "location": {
+      "lat": 19.017656,
+      "lng": 72.856178
+    }
+  },
+  {
+    "id": "taj_mahal",
+    "location": {
+      "lat": 27.174858,
+      "lng": 78.042383
+    }
+  },
+  {
+    "id": "new_delhi",
+    "location": {
+      "lat": 28.635308,
+      "lng": 77.22496
+    }
+  },
+  {
+    "id": "mussoorie",
+    "location": {
+      "lat": 30.449895,
+      "lng": 78.080006
+    }
+  },
+  {
+    "id": "karachi",
+    "location": {
+      "lat": 24.893379,
+      "lng": 67.028061
+    }
+  },
+  {
+    "id": "islamabad",
+    "location": {
+      "lat": 33.718151,
+      "lng": 73.060547
+    }
+  },
+  {
+    "id": "kabul",
+    "location": {
+      "lat": 34.547392,
+      "lng": 69.204575
+    }
+  },
+  {
+    "id": "ashgabat",
+    "location": {
+      "lat": 37.962404,
+      "lng": 58.302483
+    }
+  },
+  {
+    "id": "zarafshan",
+    "location": {
+      "lat": 41.578861,
+      "lng": 64.19313
+    }
+  },
+  {
+    "id": "aqtobe",
+    "location": {
+      "lat": 50.270931,
+      "lng": 57.23138
+    }
+  },
+  {
+    "id": "kirov",
+    "location": {
+      "lat": 58.596081,
+      "lng": 49.662659
+    }
+  },
+  {
+    "id": "samara",
+    "location": {
+      "lat": 53.20216,
+      "lng": 50.159618
+    }
+  },
+  {
+    "id": "tbilisi",
+    "location": {
+      "lat": 41.725649,
+      "lng": 44.829205
+    }
+  },
+  {
+    "id": "baku",
+    "location": {
+      "lat": 40.405388,
+      "lng": 49.867367
+    }
+  },
+  {
+    "id": "yerevan",
+    "location": {
+      "lat": 40.15959,
+      "lng": 44.508999
+    }
+  },
+  {
+    "id": "tehran",
+    "location": {
+      "lat": 35.696111,
+      "lng": 51.423056
+    }
+  },
+  {
+    "id": "kuwait_city",
+    "location": {
+      "lat": 29.3697222,
+      "lng": 47.9783333
+    }
+  },
+  {
+    "id": "riffa",
+    "location": {
+      "lat": 26.1226062,
+      "lng": 50.534262
+    }
+  },
+  {
+    "id": "doha",
+    "location": {
+      "lat": 25.2854473,
+      "lng": 51.5310398
+    }
+  },
+  {
+    "id": "abu_dhabi",
+    "location": {
+      "lat": 24.457818,
+      "lng": 54.400728
+    }
+  },
+  {
+    "id": "sur",
+    "location": {
+      "lat": 22.568,
+      "lng": 59.5269
+    }
+  },
+  {
+    "id": "victoria",
+    "location": {
+      "lat": -4.6309,
+      "lng": 55.4466
+    }
+  },
+  {
+    "id": "saint-denis",
+    "location": {
+      "lat": -20.8906596,
+      "lng": 55.4550536
+    }
+  },
+  {
+    "id": "mahebourg",
+    "location": {
+      "lat": -20.4069809,
+      "lng": 57.70042
+    }
+  },
+  {
+    "id": "enderby_land",
+    "location": {
+      "lat": -67.5,
+      "lng": 53
+    }
+  },
+  {
+    "id": "crozet_islands",
+    "location": {
+      "lat": -46.413245,
+      "lng": 51.800537
+    }
+  },
+  {
+    "id": "prince_edward_islands",
+    "location": {
+      "lat": -46.642847,
+      "lng": 37.93647
+    }
+  },
+  {
+    "id": "taolagnaro",
+    "location": {
+      "lat": -25.0245,
+      "lng": 46.9886
+    }
+  },
+  {
+    "id": "antananarivo",
+    "location": {
+      "lat": -18.903084,
+      "lng": 47.521305
+    }
+  },
+  {
+    "id": "mamoudzou",
+    "location": {
+      "lat": -12.7809488,
+      "lng": 45.227872
+    }
+  },
+  {
+    "id": "moroni",
+    "location": {
+      "lat": -11.7004,
+      "lng": 43.2412
+    }
+  },
+  {
+    "id": "zanzibar",
+    "location": {
+      "lat": -6.097406,
+      "lng": 39.3822
+    }
+  },
+  {
+    "id": "mombasa",
+    "location": {
+      "lat": -4.053054,
+      "lng": 39.672859
+    }
+  },
+  {
+    "id": "merca",
+    "location": {
+      "lat": 1.7174656,
+      "lng": 44.7686135
+    }
+  },
+  {
+    "id": "kampala",
+    "location": {
+      "lat": 0.314482,
+      "lng": 32.580986
+    }
+  },
+  {
+    "id": "nairobi",
+    "location": {
+      "lat": -1.292197,
+      "lng": 36.811676
+    }
+  },
+  {
+    "id": "jima",
+    "location": {
+      "lat": 7.916667,
+      "lng": 40.033333
+    }
+  },
+  {
+    "id": "tadjoura",
+    "location": {
+      "lat": 11.7913106,
+      "lng": 42.8796227
+    }
+  },
+  {
+    "id": "taiz",
+    "location": {
+      "lat": 13.5775886,
+      "lng": 44.0177989
+    }
+  },
+  {
+    "id": "asmara",
+    "location": {
+      "lat": 15.3228767,
+      "lng": 38.9250517
+    }
+  },
+  {
+    "id": "jizan",
+    "location": {
+      "lat": 16.884389,
+      "lng": 42.567816
+    }
+  },
+  {
+    "id": "baghdad",
+    "location": {
+      "lat": 33.3157,
+      "lng": 44.3922
+    }
+  },
+  {
+    "id": "rostov_on_don",
+    "location": {
+      "lat": 47.229309,
+      "lng": 39.717074
+    }
+  },
+  {
+    "id": "moscow",
+    "location": {
+      "lat": 55.755786,
+      "lng": 37.617633
+    }
+  },
+  {
+    "id": "st_petersburg",
+    "location": {
+      "lat": 59.939039,
+      "lng": 30.315785
+    }
+  },
+  {
+    "id": "rovaniemi",
+    "location": {
+      "lat": 66.543708,
+      "lng": 25.847187
+    }
+  },
+  {
+    "id": "helsinki",
+    "location": {
+      "lat": 60.17294,
+      "lng": 24.936218
+    }
+  },
+  {
+    "id": "tartu",
+    "location": {
+      "lat": 58.370884,
+      "lng": 26.714828
+    }
+  },
+  {
+    "id": "riga",
+    "location": {
+      "lat": 56.948455,
+      "lng": 24.097415
+    }
+  },
+  {
+    "id": "kaunas",
+    "location": {
+      "lat": 54.901215,
+      "lng": 23.909478
+    }
+  },
+  {
+    "id": "gomel",
+    "location": {
+      "lat": 52.434005,
+      "lng": 30.999845
+    }
+  },
+  {
+    "id": "odessa",
+    "location": {
+      "lat": 46.490499,
+      "lng": 30.741077
+    }
+  },
+  {
+    "id": "chisinau",
+    "location": {
+      "lat": 47.016717,
+      "lng": 28.849742
+    }
+  },
+  {
+    "id": "cluj_napoca",
+    "location": {
+      "lat": 46.772348,
+      "lng": 23.596055
+    }
+  },
+  {
+    "id": "bucharest",
+    "location": {
+      "lat": 44.430785,
+      "lng": 26.098053
+    }
+  },
+  {
+    "id": "sofia",
+    "location": {
+      "lat": 42.696777,
+      "lng": 23.321888
+    }
+  },
+  {
+    "id": "thessaloniki",
+    "location": {
+      "lat": 40.635488,
+      "lng": 22.937113
+    }
+  },
+  {
+    "id": "cesme",
+    "location": {
+      "lat": 38.3209,
+      "lng": 26.3051
+    }
+  },
+  {
+    "id": "istanbul",
+    "location": {
+      "lat": 41.012379,
+      "lng": 28.975926
+    }
+  },
+  {
+    "id": "myra",
+    "location": {
+      "lat": 36.258908,
+      "lng": 29.984556
+    }
+  },
+  {
+    "id": "nicosia",
+    "location": {
+      "lat": 35.166932,
+      "lng": 33.366508
+    }
+  },
+  {
+    "id": "beirut",
+    "location": {
+      "lat": 33.8937913,
+      "lng": 35.5017767
+    }
+  },
+  {
+    "id": "damascus",
+    "location": {
+      "lat": 33.5138073,
+      "lng": 36.2765279
+    }
+  },
+  {
+    "id": "zarqa",
+    "location": {
+      "lat": 32.0608187,
+      "lng": 36.0941795
+    }
+  },
+  {
+    "id": "jerusalem",
+    "location": {
+      "lat": 31.777577,
+      "lng": 35.235772
+    }
+  },
+  {
+    "id": "alexandria",
+    "location": {
+      "lat": 31.208137,
+      "lng": 29.919844
+    }
+  },
+  {
+    "id": "kusti",
+    "location": {
+      "lat": 13.159,
+      "lng": 32.6594
+    }
+  },
+  {
+    "id": "juba",
+    "location": {
+      "lat": 4.848364,
+      "lng": 31.609121
+    }
+  },
+  {
+    "id": "kigali",
+    "location": {
+      "lat": -1.9705786,
+      "lng": 30.1044288
+    }
+  },
+  {
+    "id": "bujumbura",
+    "location": {
+      "lat": -3.361378,
+      "lng": 29.3598782
+    }
+  },
+  {
+    "id": "kindu",
+    "location": {
+      "lat": -2.92075,
+      "lng": 25.915138
+    }
+  },
+  {
+    "id": "kabwe",
+    "location": {
+      "lat": -8.568496,
+      "lng": 29.562201
+    }
+  },
+  {
+    "id": "mzuzu",
+    "location": {
+      "lat": -11.4389649,
+      "lng": 34.0084395
+    }
+  },
+  {
+    "id": "victoria_falls",
+    "location": {
+      "lat": -17.933113,
+      "lng": 25.827452
+    }
+  },
+  {
+    "id": "gaborone",
+    "location": {
+      "lat": -24.628545,
+      "lng": 25.914042
+    }
+  },
+  {
+    "id": "johannesburg",
+    "location": {
+      "lat": -26.201452,
+      "lng": 28.045488
+    }
+  },
+  {
+    "id": "mbabane",
+    "location": {
+      "lat": -26.3054482,
+      "lng": 31.1366715
+    }
+  },
+  {
+    "id": "maputo",
+    "location": {
+      "lat": -25.965453,
+      "lng": 32.583733
+    }
+  },
+  {
+    "id": "maseru",
+    "location": {
+      "lat": -29.3150767,
+      "lng": 27.4869229
+    }
+  },
+  {
+    "id": "cape_town",
+    "location": {
+      "lat": -33.918292,
+      "lng": 18.424072
+    }
+  },
+  {
+    "id": "swakopmund",
+    "location": {
+      "lat": -22.647148,
+      "lng": 14.578359
+    }
+  },
+  {
+    "id": "luanda",
+    "location": {
+      "lat": -8.815502,
+      "lng": 13.227097
+    }
+  },
+  {
+    "id": "pointe_noire",
+    "location": {
+      "lat": -4.768636,
+      "lng": 11.855747
+    }
+  },
+  {
+    "id": "kango",
+    "location": {
+      "lat": 0.1578,
+      "lng": 10.102
+    }
+  },
+  {
+    "id": "bambari",
+    "location": {
+      "lat": 5.7566,
+      "lng": 20.6665
+    }
+  },
+  {
+    "id": "douala",
+    "location": {
+      "lat": 4.0445,
+      "lng": 9.6977
+    }
+  },
+  {
+    "id": "malabo",
+    "location": {
+      "lat": 3.753382,
+      "lng": 8.777732
+    }
+  },
+  {
+    "id": "sao_tome",
+    "location": {
+      "lat": 0.3301924,
+      "lng": 6.733343
+    }
+  },
+  {
+    "id": "lagos",
+    "location": {
+      "lat": 6.453,
+      "lng": 3.3958
+    }
+  },
+  {
+    "id": "abuja",
+    "location": {
+      "lat": 9.058533,
+      "lng": 7.488899
+    }
+  },
+  {
+    "id": "ndjamena",
+    "location": {
+      "lat": 12.130897,
+      "lng": 15.040981
+    }
+  },
+  {
+    "id": "agadez",
+    "location": {
+      "lat": 16.9893,
+      "lng": 7.9886
+    }
+  },
+  {
+    "id": "sabha",
+    "location": {
+      "lat": 27.0521,
+      "lng": 14.4161
+    }
+  },
+  {
+    "id": "bordj_bou_arreridj",
+    "location": {
+      "lat": 36.070905,
+      "lng": 4.756993
+    }
+  },
+  {
+    "id": "tunis",
+    "location": {
+      "lat": 36.8064948,
+      "lng": 10.1815316
+    }
+  },
+  {
+    "id": "gozo",
+    "location": {
+      "lat": 36.044907,
+      "lng": 14.239278
+    }
+  },
+  {
+    "id": "palermo",
+    "location": {
+      "lat": 38.115681,
+      "lng": 13.361159
+    }
+  },
+  {
+    "id": "sorrento",
+    "location": {
+      "lat": 40.6262925,
+      "lng": 14.3757985
+    }
+  },
+  {
+    "id": "rome",
+    "location": {
+      "lat": 41.895466,
+      "lng": 12.482324
+    }
+  },
+  {
+    "id": "vatican_city",
+    "location": {
+      "lat": 41.902916,
+      "lng": 12.453389
+    }
+  },
+  {
+    "id": "dogana",
+    "location": {
+      "lat": 43.9810089,
+      "lng": 12.4896372
+    }
+  },
+  {
+    "id": "venice",
+    "location": {
+      "lat": 45.434961,
+      "lng": 12.338505
+    }
+  },
+  {
+    "id": "split",
+    "location": {
+      "lat": 43.515996,
+      "lng": 16.446622
+    }
+  },
+  {
+    "id": "podgorica",
+    "location": {
+      "lat": 42.4304196,
+      "lng": 19.2593642
+    }
+  },
+  {
+    "id": "tirana",
+    "location": {
+      "lat": 41.3275459,
+      "lng": 19.8186982
+    }
+  },
+  {
+    "id": "belgrade",
+    "location": {
+      "lat": 44.786568,
+      "lng": 20.4489216
+    }
+  },
+  {
+    "id": "banja_luka",
+    "location": {
+      "lat": 44.762885,
+      "lng": 17.186565
+    }
+  },
+  {
+    "id": "ljubljana",
+    "location": {
+      "lat": 46.051426,
+      "lng": 14.505965
+    }
+  },
+  {
+    "id": "szekesfehervar",
+    "location": {
+      "lat": 47.185014,
+      "lng": 18.423275
+    }
+  },
+  {
+    "id": "bratislava",
+    "location": {
+      "lat": 48.148376,
+      "lng": 17.10731
+    }
+  },
+  {
+    "id": "prague",
+    "location": {
+      "lat": 50.087811,
+      "lng": 14.42046
+    }
+  },
+  {
+    "id": "katowice",
+    "location": {
+      "lat": 50.264003,
+      "lng": 19.033466
+    }
+  },
+  {
+    "id": "salzburg",
+    "location": {
+      "lat": 47.81014,
+      "lng": 13.052607
+    }
+  },
+  {
+    "id": "vaduz",
+    "location": {
+      "lat": 47.1410303,
+      "lng": 9.5209277
+    }
+  },
+  {
+    "id": "lucerne",
+    "location": {
+      "lat": 47.051741,
+      "lng": 8.308391
+    }
+  },
+  {
+    "id": "nuremberg",
+    "location": {
+      "lat": 49.451605,
+      "lng": 11.078814
+    }
+  },
+  {
+    "id": "berlin",
+    "location": {
+      "lat": 52.52348,
+      "lng": 13.411494
+    }
+  },
+  {
+    "id": "hamburg",
+    "location": {
+      "lat": 53.559073,
+      "lng": 9.990692
+    }
+  },
+  {
+    "id": "copenhagen",
+    "location": {
+      "lat": 55.677004,
+      "lng": 12.568016
+    }
+  },
+  {
+    "id": "stockholm",
+    "location": {
+      "lat": 59.33389,
+      "lng": 18.06427
+    }
+  },
+  {
+    "id": "ostersund",
+    "location": {
+      "lat": 63.178579,
+      "lng": 14.635339
+    }
+  },
+  {
+    "id": "trondheim",
+    "location": {
+      "lat": 63.43028,
+      "lng": 10.396853
+    }
+  },
+  {
+    "id": "netherlands",
+    "location": {
+      "lat": 52.373812,
+      "lng": 4.890951
+    }
+  },
+  {
+    "id": "antwerp",
+    "location": {
+      "lat": 51.219773,
+      "lng": 4.394649
+    }
+  },
+  {
+    "id": "paris",
+    "location": {
+      "lat": 48.856667,
+      "lng": 2.350987
+    }
+  },
+  {
+    "id": "luxembourg",
+    "location": {
+      "lat": 49.610004,
+      "lng": 6.129596
+    }
+  },
+  {
+    "id": "monte_carlo",
+    "location": {
+      "lat": 43.740439,
+      "lng": 7.425577
+    }
+  },
+  {
+    "id": "encamp",
+    "location": {
+      "lat": 42.536331,
+      "lng": 1.58311
+    }
+  },
+  {
+    "id": "barcelona",
+    "location": {
+      "lat": 41.387917,
+      "lng": 2.169919
+    }
+  },
+  {
+    "id": "madrid",
+    "location": {
+      "lat": 40.416691,
+      "lng": -3.700345
+    }
+  },
+  {
+    "id": "seville",
+    "location": {
+      "lat": 37.389022,
+      "lng": -5.98454
+    }
+  },
+  {
+    "id": "essaouira",
+    "location": {
+      "lat": 31.510357,
+      "lng": -9.772413
+    }
+  },
+  {
+    "id": "kiffa",
+    "location": {
+      "lat": 16.617,
+      "lng": -11.3987
+    }
+  },
+  {
+    "id": "tombouctou",
+    "location": {
+      "lat": 16.7688,
+      "lng": -3.0073
+    }
+  },
+  {
+    "id": "koudougou",
+    "location": {
+      "lat": 12.2562183,
+      "lng": -2.3517526
+    }
+  },
+  {
+    "id": "djougou",
+    "location": {
+      "lat": 9.7080916,
+      "lng": 1.6663523
+    }
+  },
+  {
+    "id": "lome",
+    "location": {
+      "lat": 6.128357,
+      "lng": 1.22745
+    }
+  },
+  {
+    "id": "accra",
+    "location": {
+      "lat": 5.55824,
+      "lng": -0.196724
+    }
+  },
+  {
+    "id": "divo",
+    "location": {
+      "lat": 5.8478,
+      "lng": -5.3628
+    }
+  },
+  {
+    "id": "gbarnga",
+    "location": {
+      "lat": 7.0024321,
+      "lng": -9.4728244
+    }
+  },
+  {
+    "id": "bo",
+    "location": {
+      "lat": 7.9551791,
+      "lng": -11.7409946
+    }
+  },
+  {
+    "id": "labe",
+    "location": {
+      "lat": 11.323278,
+      "lng": -12.298036
+    }
+  },
+  {
+    "id": "bissau",
+    "location": {
+      "lat": 11.8632196,
+      "lng": -15.5843227
+    }
+  },
+  {
+    "id": "bignona",
+    "location": {
+      "lat": 12.8135,
+      "lng": -16.2386
+    }
+  },
+  {
+    "id": "serekunda",
+    "location": {
+      "lat": 13.4502991,
+      "lng": -16.6880841
+    }
+  },
+  {
+    "id": "dakar",
+    "location": {
+      "lat": 14.751311,
+      "lng": -17.333336
+    }
+  },
+  {
+    "id": "santa_cruz_de_tenerife",
+    "location": {
+      "lat": 28.46981,
+      "lng": -16.254856
+    }
+  },
+  {
+    "id": "lisbon",
+    "location": {
+      "lat": 38.708286,
+      "lng": -9.136162
+    }
+  },
+  {
+    "id": "bilbao",
+    "location": {
+      "lat": 43.2569629,
+      "lng": -2.9234409
+    }
+  },
+  {
+    "id": "toulouse",
+    "location": {
+      "lat": 43.600443,
+      "lng": 1.450444
+    }
+  },
+  {
+    "id": "mont_saint_michel",
+    "location": {
+      "lat": 48.635899,
+      "lng": -1.511551
+    }
+  },
+  {
+    "id": "london",
+    "location": {
+      "lat": 51.500152,
+      "lng": -0.126236
+    }
+  },
+  {
+    "id": "swansea",
+    "location": {
+      "lat": 51.620069,
+      "lng": -3.943367
+    }
+  },
+  {
+    "id": "liverpool",
+    "location": {
+      "lat": 53.406759,
+      "lng": -2.993663
+    }
+  },
+  {
+    "id": "edinburgh",
+    "location": {
+      "lat": 55.950176,
+      "lng": -3.187536
+    }
+  },
+  {
+    "id": "douglas",
+    "location": {
+      "lat": 54.152981,
+      "lng": -4.48579
+    }
+  },
+  {
+    "id": "dublin",
+    "location": {
+      "lat": 53.343865,
+      "lng": -6.254954
+    }
+  },
+  {
+    "id": "belfast",
+    "location": {
+      "lat": 54.596471,
+      "lng": -5.930117
+    }
+  },
+  {
+    "id": "shannon",
+    "location": {
+      "lat": 52.710743,
+      "lng": -8.878969
+    }
+  },
+  {
+    "id": "akureyri",
+    "location": {
+      "lat": 65.681097,
+      "lng": -18.090022
+    }
+  },
+  {
+    "id": "lajes_do_pico",
+    "location": {
+      "lat": 38.472124,
+      "lng": -28.288376
+    }
+  },
+  {
+    "id": "sao_filipe",
+    "location": {
+      "lat": 14.895901,
+      "lng": -24.500119
+    }
+  },
+  {
+    "id": "grytviken",
+    "location": {
+      "lat": -54.274151,
+      "lng": -36.511219
+    }
+  },
+  {
+    "id": "goose_green",
+    "location": {
+      "lat": -51.8311,
+      "lng": -58.969021
+    }
+  },
+  {
+    "id": "punta_arenas",
+    "location": {
+      "lat": -53.160207,
+      "lng": -70.90555
+    }
+  },
+  {
+    "id": "buenos_aires",
+    "location": {
+      "lat": -34.608418,
+      "lng": -58.373161
+    }
+  },
+  {
+    "id": "montevideo",
+    "location": {
+      "lat": -34.881988,
+      "lng": -56.182022
+    }
+  },
+  {
+    "id": "cordoba",
+    "location": {
+      "lat": -31.36628,
+      "lng": -64.201534
+    }
+  },
+  {
+    "id": "sao_paulo",
+    "location": {
+      "lat": -23.548943,
+      "lng": -46.638818
+    }
+  },
+  {
+    "id": "rio_de_janeiro",
+    "location": {
+      "lat": -22.903539,
+      "lng": -43.209587
+    }
+  },
+  {
+    "id": "cayenne",
+    "location": {
+      "lat": 4.92242,
+      "lng": -52.3134531
+    }
+  },
+  {
+    "id": "paramaribo",
+    "location": {
+      "lat": 5.8520355,
+      "lng": -55.2038278
+    }
+  },
+  {
+    "id": "georgetown",
+    "location": {
+      "lat": 6.804611,
+      "lng": -58.154831
+    }
+  },
+  {
+    "id": "rio_claro",
+    "location": {
+      "lat": 10.304254,
+      "lng": -61.17115
+    }
+  },
+  {
+    "id": "saint_georges",
+    "location": {
+      "lat": 12.053968,
+      "lng": -61.748614
+    }
+  },
+  {
+    "id": "kingstown",
+    "location": {
+      "lat": 13.155111,
+      "lng": -61.228854
+    }
+  },
+  {
+    "id": "castries",
+    "location": {
+      "lat": 14.011044,
+      "lng": -60.990031
+    }
+  },
+  {
+    "id": "holetown",
+    "location": {
+      "lat": 13.192174,
+      "lng": -59.636538
+    }
+  },
+  {
+    "id": "le_vauclin",
+    "location": {
+      "lat": 14.5456332,
+      "lng": -60.8391304
+    }
+  },
+  {
+    "id": "roseau",
+    "location": {
+      "lat": 15.3091676,
+      "lng": -61.3793554
+    }
+  },
+  {
+    "id": "baie-mahault",
+    "location": {
+      "lat": 16.2444738,
+      "lng": -61.571718
+    }
+  },
+  {
+    "id": "cedar_grove",
+    "location": {
+      "lat": 17.1592525,
+      "lng": -61.8262956
+    }
+  },
+  {
+    "id": "san_juan",
+    "location": {
+      "lat": 18.46646,
+      "lng": -66.118302
+    }
+  },
+  {
+    "id": "nuuk",
+    "location": {
+      "lat": 64.18362,
+      "lng": -51.721407
+    }
+  },
+  {
+    "id": "grand_falls-windsor",
+    "location": {
+      "lat": 48.929001,
+      "lng": -55.65049
+    }
+  },
+  {
+    "id": "labrador_city",
+    "location": {
+      "lat": 52.945175,
+      "lng": -66.909417
+    }
+  },
+  {
+    "id": "charlottetown",
+    "location": {
+      "lat": 46.235419,
+      "lng": -63.126521
+    }
+  },
+  {
+    "id": "dartmouth",
+    "location": {
+      "lat": 44.670089,
+      "lng": -63.577491
+    }
+  },
+  {
+    "id": "st_john",
+    "location": {
+      "lat": 45.272938,
+      "lng": -66.063243
+    }
+  },
+  {
+    "id": "caracas",
+    "location": {
+      "lat": 10.503259,
+      "lng": -66.918161
+    }
+  },
+  {
+    "id": "manaus",
+    "location": {
+      "lat": -3.107192,
+      "lng": -60.026127
+    }
+  },
+  {
+    "id": "cuiaba",
+    "location": {
+      "lat": -15.600754,
+      "lng": -56.096769
+    }
+  },
+  {
+    "id": "san_pedro",
+    "location": {
+      "lat": -24.091369,
+      "lng": -56.446724
+    }
+  },
+  {
+    "id": "santa_cruz_de_la_sierra",
+    "location": {
+      "lat": -17.783169,
+      "lng": -63.182461
+    }
+  },
+  {
+    "id": "iquique",
+    "location": {
+      "lat": -20.210988,
+      "lng": -70.151469
+    }
+  },
+  {
+    "id": "machu_picchu",
+    "location": {
+      "lat": -13.163737,
+      "lng": -72.545777
+    }
+  },
+  {
+    "id": "lima",
+    "location": {
+      "lat": -12.043333,
+      "lng": -77.028333
+    }
+  },
+  {
+    "id": "guayaquil",
+    "location": {
+      "lat": -2.171583,
+      "lng": -79.926286
+    }
+  },
+  {
+    "id": "bogota",
+    "location": {
+      "lat": 4.605172,
+      "lng": -74.075317
+    }
+  },
+  {
+    "id": "coco_solo",
+    "location": {
+      "lat": 9.368985,
+      "lng": -79.879913
+    }
+  },
+  {
+    "id": "montego_bay",
+    "location": {
+      "lat": 18.471293,
+      "lng": -77.924042
+    }
+  },
+  {
+    "id": "camaguey",
+    "location": {
+      "lat": 21.379674,
+      "lng": -77.91529
+    }
+  },
+  {
+    "id": "port_au_prince",
+    "location": {
+      "lat": 18.549651,
+      "lng": -72.339052
+    }
+  },
+  {
+    "id": "matthew_town",
+    "location": {
+      "lat": 20.95027,
+      "lng": -73.682953
+    }
+  },
+  {
+    "id": "santo_domingo",
+    "location": {
+      "lat": 18.4860575,
+      "lng": -69.9312117
+    }
+  },
+  {
+    "id": "orlando",
+    "location": {
+      "lat": 28.540384,
+      "lng": -81.379227
+    }
+  },
+  {
+    "id": "atlanta",
+    "location": {
+      "lat": 33.754487,
+      "lng": -84.389663
+    }
+  },
+  {
+    "id": "charleston",
+    "location": {
+      "lat": 32.793053,
+      "lng": -79.941294
+    }
+  },
+  {
+    "id": "raleigh",
+    "location": {
+      "lat": 35.776246,
+      "lng": -78.641057
+    }
+  },
+  {
+    "id": "charleston_wv",
+    "location": {
+      "lat": 38.353298,
+      "lng": -81.635375
+    }
+  },
+  {
+    "id": "newport_news",
+    "location": {
+      "lat": 37.088631,
+      "lng": -76.487343
+    }
+  },
+  {
+    "id": "washington",
+    "location": {
+      "lat": 38.908412,
+      "lng": -77.03172
+    }
+  },
+  {
+    "id": "baltimore",
+    "location": {
+      "lat": 39.294255,
+      "lng": -76.614275
+    }
+  },
+  {
+    "id": "wilmington",
+    "location": {
+      "lat": 39.742961,
+      "lng": -75.538493
+    }
+  },
+  {
+    "id": "hershey",
+    "location": {
+      "lat": 40.285521,
+      "lng": -76.651852
+    }
+  },
+  {
+    "id": "asbury_park",
+    "location": {
+      "lat": 40.220598,
+      "lng": -74.011741
+    }
+  },
+  {
+    "id": "new_york",
+    "location": {
+      "lat": 40.75604,
+      "lng": -73.986941
+    }
+  },
+  {
+    "id": "new_haven",
+    "location": {
+      "lat": 41.766059,
+      "lng": -72.674078
+    }
+  },
+  {
+    "id": "newport",
+    "location": {
+      "lat": 41.489675,
+      "lng": -71.316599
+    }
+  },
+  {
+    "id": "boston",
+    "location": {
+      "lat": 42.35888,
+      "lng": -71.056896
+    }
+  },
+  {
+    "id": "manchester",
+    "location": {
+      "lat": 42.991007,
+      "lng": -71.463082
+    }
+  },
+  {
+    "id": "burlington",
+    "location": {
+      "lat": 44.476188,
+      "lng": -73.211815
+    }
+  },
+  {
+    "id": "maine",
+    "location": {
+      "lat": 43.65467,
+      "lng": -70.262434
+    }
+  },
+  {
+    "id": "quebec_city",
+    "location": {
+      "lat": 46.813919,
+      "lng": -71.206137
+    }
+  },
+  {
+    "id": "montreal",
+    "location": {
+      "lat": 45.545447,
+      "lng": -73.639076
+    }
+  },
+  {
+    "id": "ottawa",
+    "location": {
+      "lat": 45.422552,
+      "lng": -75.697517
+    }
+  },
+  {
+    "id": "iqaluit",
+    "location": {
+      "lat": 63.74676,
+      "lng": -68.517898
+    }
+  },
+  {
+    "id": "kingston",
+    "location": {
+      "lat": 44.231173,
+      "lng": -76.495647
+    }
+  },
+  {
+    "id": "toronto",
+    "location": {
+      "lat": 43.670233,
+      "lng": -79.386755
+    }
+  },
+  {
+    "id": "sault_ste_marie",
+    "location": {
+      "lat": 46.514413,
+      "lng": -84.332533
+    }
+  },
+  {
+    "id": "detroit",
+    "location": {
+      "lat": 42.330165,
+      "lng": -83.045913
+    }
+  },
+  {
+    "id": "sandusky",
+    "location": {
+      "lat": 41.458086,
+      "lng": -82.711054
+    }
+  },
+  {
+    "id": "columbus",
+    "location": {
+      "lat": 39.962208,
+      "lng": -83.000676
+    }
+  },
+  {
+    "id": "indianapolis",
+    "location": {
+      "lat": 39.767016,
+      "lng": -86.156255
+    }
+  },
+  {
+    "id": "santa_claus",
+    "location": {
+      "lat": 38.120243,
+      "lng": -86.914129
+    }
+  },
+  {
+    "id": "louisville",
+    "location": {
+      "lat": 38.254552,
+      "lng": -85.759486
+    }
+  },
+  {
+    "id": "nashville",
+    "location": {
+      "lat": 36.165416,
+      "lng": -86.783382
+    }
+  },
+  {
+    "id": "st_louis",
+    "location": {
+      "lat": 38.627522,
+      "lng": -90.19841
+    }
+  },
+  {
+    "id": "montgomery",
+    "location": {
+      "lat": 32.380246,
+      "lng": -86.309184
+    }
+  },
+  {
+    "id": "belize_city",
+    "location": {
+      "lat": 17.5045661,
+      "lng": -88.1962133
+    }
+  },
+  {
+    "id": "san_pedro_sula",
+    "location": {
+      "lat": 15.511452,
+      "lng": -88.025662
+    }
+  },
+  {
+    "id": "matagalpa",
+    "location": {
+      "lat": 12.9290069,
+      "lng": -85.9151211
+    }
+  },
+  {
+    "id": "san_jose",
+    "location": {
+      "lat": 9.927128,
+      "lng": -84.082012
+    }
+  },
+  {
+    "id": "fernandina",
+    "location": {
+      "lat": -0.378108,
+      "lng": -91.518932
+    }
+  },
+  {
+    "id": "santa_tecla",
+    "location": {
+      "lat": 13.6757837,
+      "lng": -89.2894733
+    }
+  },
+  {
+    "id": "quetzaltenango",
+    "location": {
+      "lat": 14.836156,
+      "lng": -91.521959
+    }
+  },
+  {
+    "id": "new_orleans",
+    "location": {
+      "lat": 29.943073,
+      "lng": -90.070381
+    }
+  },
+  {
+    "id": "jackson",
+    "location": {
+      "lat": 32.312208,
+      "lng": -90.177951
+    }
+  },
+  {
+    "id": "fayetteville",
+    "location": {
+      "lat": 36.063829,
+      "lng": -94.157254
+    }
+  },
+  {
+    "id": "cedar_rapids",
+    "location": {
+      "lat": 41.978766,
+      "lng": -91.673638
+    }
+  },
+  {
+    "id": "chicago",
+    "location": {
+      "lat": 41.879535,
+      "lng": -87.624333
+    }
+  },
+  {
+    "id": "milwaukee",
+    "location": {
+      "lat": 43.040658,
+      "lng": -87.906131
+    }
+  },
+  {
+    "id": "minneapolis",
+    "location": {
+      "lat": 44.977482,
+      "lng": -93.264351
+    }
+  },
+  {
+    "id": "winnipeg",
+    "location": {
+      "lat": 49.895591,
+      "lng": -97.138341
+    }
+  },
+  {
+    "id": "fargo",
+    "location": {
+      "lat": 46.875,
+      "lng": -96.798263
+    }
+  },
+  {
+    "id": "sioux_falls",
+    "location": {
+      "lat": 43.54599,
+      "lng": -96.731291
+    }
+  },
+  {
+    "id": "lincoln",
+    "location": {
+      "lat": 40.813628,
+      "lng": -96.70262
+    }
+  },
+  {
+    "id": "lawrence",
+    "location": {
+      "lat": 38.94261,
+      "lng": -95.260632
+    }
+  },
+  {
+    "id": "tulsa",
+    "location": {
+      "lat": 36.133354,
+      "lng": -95.975663
+    }
+  },
+  {
+    "id": "dallas",
+    "location": {
+      "lat": 32.775146,
+      "lng": -96.792098
+    }
+  },
+  {
+    "id": "monterrey",
+    "location": {
+      "lat": 25.67464,
+      "lng": -100.309639
+    }
+  },
+  {
+    "id": "guadalajara",
+    "location": {
+      "lat": 20.659649,
+      "lng": -103.349625
+    }
+  },
+  {
+    "id": "mexico_city",
+    "location": {
+      "lat": 19.42705,
+      "lng": -99.127571
+    }
+  },
+  {
+    "id": "easter_island",
+    "location": {
+      "lat": -27.130829,
+      "lng": -109.342495
+    }
+  },
+  {
+    "id": "cabo_san_lucas",
+    "location": {
+      "lat": 22.890533,
+      "lng": -109.916737
+    }
+  },
+  {
+    "id": "durango",
+    "location": {
+      "lat": 24.028313,
+      "lng": -104.651842
+    }
+  },
+  {
+    "id": "el_paso",
+    "location": {
+      "lat": 31.76745,
+      "lng": -106.483691
+    }
+  },
+  {
+    "id": "roswell",
+    "location": {
+      "lat": 33.370915,
+      "lng": -104.532024
+    }
+  },
+  {
+    "id": "colorado_springs",
+    "location": {
+      "lat": 38.838114,
+      "lng": -104.82136
+    }
+  },
+  {
+    "id": "boulder",
+    "location": {
+      "lat": 40.018949,
+      "lng": -105.275239
+    }
+  },
+  {
+    "id": "laramie",
+    "location": {
+      "lat": 41.311255,
+      "lng": -105.59514
+    }
+  },
+  {
+    "id": "calgary",
+    "location": {
+      "lat": 51.053728,
+      "lng": -114.062474
+    }
+  },
+  {
+    "id": "edmonton",
+    "location": {
+      "lat": 53.544698,
+      "lng": -113.492614
+    }
+  },
+  {
+    "id": "saskatoon",
+    "location": {
+      "lat": 52.129322,
+      "lng": -106.670527
+    }
+  },
+  {
+    "id": "echo_bay",
+    "location": {
+      "lat": 66.092607,
+      "lng": -118.026662
+    }
+  },
+  {
+    "id": "forty_mile",
+    "location": {
+      "lat": 64.45,
+      "lng": -140.55
+    }
+  },
+  {
+    "id": "missoula",
+    "location": {
+      "lat": 46.874495,
+      "lng": -114.001853
+    }
+  },
+  {
+    "id": "boise",
+    "location": {
+      "lat": 43.602071,
+      "lng": -116.212539
+    }
+  },
+  {
+    "id": "elko",
+    "location": {
+      "lat": 40.832862,
+      "lng": -115.764251
+    }
+  },
+  {
+    "id": "salt_lake_city",
+    "location": {
+      "lat": 40.761949,
+      "lng": -111.891219
+    }
+  },
+  {
+    "id": "phoenix",
+    "location": {
+      "lat": 33.453214,
+      "lng": -112.07428
+    }
+  },
+  {
+    "id": "tucson",
+    "location": {
+      "lat": 32.227832,
+      "lng": -110.943784
+    }
+  },
+  {
+    "id": "san_diego",
+    "location": {
+      "lat": 32.718834,
+      "lng": -117.163841
+    }
+  },
+  {
+    "id": "los_angeles",
+    "location": {
+      "lat": 34.052234,
+      "lng": -118.243685
+    }
+  },
+  {
+    "id": "las_vegas",
+    "location": {
+      "lat": 36.117142,
+      "lng": -115.173159
+    }
+  },
+  {
+    "id": "yosemite",
+    "location": {
+      "lat": 37.743938,
+      "lng": -119.595463
+    }
+  },
+  {
+    "id": "san_francisco",
+    "location": {
+      "lat": 37.775196,
+      "lng": -122.419204
+    }
+  },
+  {
+    "id": "redding",
+    "location": {
+      "lat": 40.572284,
+      "lng": -122.374268
+    }
+  },
+  {
+    "id": "eugene",
+    "location": {
+      "lat": 44.0520691,
+      "lng": -123.0867536
+    }
+  },
+  {
+    "id": "portland",
+    "location": {
+      "lat": 45.523927,
+      "lng": -122.676101
+    }
+  },
+  {
+    "id": "tacoma",
+    "location": {
+      "lat": 47.255124,
+      "lng": -122.441014
+    }
+  },
+  {
+    "id": "seattle",
+    "location": {
+      "lat": 47.620973,
+      "lng": -122.347276
+    }
+  },
+  {
+    "id": "vancouver",
+    "location": {
+      "lat": 49.303188,
+      "lng": -123.145065
+    }
+  },
+  {
+    "id": "prince_george",
+    "location": {
+      "lat": 53.917306,
+      "lng": -122.749806
+    }
+  },
+  {
+    "id": "sitka",
+    "location": {
+      "lat": 57.054969,
+      "lng": -135.331327
+    }
+  },
+  {
+    "id": "anchorage",
+    "location": {
+      "lat": 61.215603,
+      "lng": -149.897568
+    }
+  },
+  {
+    "id": "mcgrath",
+    "location": {
+      "lat": 62.947563,
+      "lng": -155.555283
+    }
+  },
+  {
+    "id": "nome_alaska",
+    "location": {
+      "lat": 64.502118,
+      "lng": -165.406729
+    }
+  },
+  {
+    "id": "lihue",
+    "location": {
+      "lat": 21.973295,
+      "lng": -159.353758
+    }
+  },
+  {
+    "id": "waipahu",
+    "location": {
+      "lat": 21.386441,
+      "lng": -158.010761
+    }
+  },
+  {
+    "id": "molokai",
+    "location": {
+      "lat": 21.139263,
+      "lng": -157.010468
+    }
+  },
+  {
+    "id": "maui",
+    "location": {
+      "lat": 20.804858,
+      "lng": -156.337974
+    }
+  },
+  {
+    "id": "hilo",
+    "location": {
+      "lat": 19.693225,
+      "lng": -155.090423
+    }
+  },
+  {
+    "id": "landing",
+    "location": {
+      "lat": 84.6,
+      "lng": 168
+    }
+  }
+]
